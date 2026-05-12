@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", sans-serif;
+
+  --color-brand: #a3ff00; /* Neon Green */
+  --color-brand-dark: #82cc00;
+  --color-bg-dark: #0a0a0a;
+  --color-card-dark: #161616;
+  --color-border-dark: #262626;
+}
+
+@layer base {
+  body {
+    @apply bg-bg-dark text-white font-sans antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display font-bold tracking-tight;
+  }
+}
+
+.glass {
+  @apply bg-card-dark/80 backdrop-blur-md border border-border-dark;
+}
+
+.btn-primary {
+  @apply bg-brand text-black font-bold py-3 px-6 rounded-xl hover:bg-brand-dark transition-all active:scale-95 flex items-center justify-center gap-2;
+}
+
+.btn-secondary {
+  @apply bg-card-dark text-white font-semibold py-3 px-6 rounded-xl border border-border-dark hover:bg-neutral-800 transition-all active:scale-95 flex items-center justify-center gap-2;
+}
+
+.card {
+  @apply bg-card-dark border border-border-dark rounded-2xl p-4 transition-all;
+}
+
+/* Custom transitions for Recharts */
+.recharts-cartesian-grid-horizontal line,
+.recharts-cartesian-grid-vertical line {
+  stroke: #262626;
+}
+
+.markdown-body h1 { @apply text-2xl mb-4 font-bold; }
+.markdown-body h2 { @apply text-xl mb-3 font-bold; }
+.markdown-body p { @apply mb-3 text-neutral-300 leading-relaxed; }
+.markdown-body ul { @apply list-disc pl-5 mb-3 space-y-1; }
+.markdown-body li { @apply text-neutral-300; }
+

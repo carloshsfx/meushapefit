@@ -1,0 +1,6 @@
+{
+  "name": "Meu Shape IA",
+  "description": "Organize seu treino, sua dieta e sua evolução em um só lugar com auxílio de inteligência artificial.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": []
+}
